@@ -1,0 +1,6 @@
+doclayout-yolo==0.0.4
+pymupdf==2.3
+pillow
+huggingface_hub
+torch
+torchvision
